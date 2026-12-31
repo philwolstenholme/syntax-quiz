@@ -24,9 +24,9 @@
   "dependencies": {
     "@base-ui/react": "^1.2.0",
     "@dnd-kit/core": "^6.3.1",
-    "@orpc/openapi": "^1.13.6",
-    "@orpc/server": "^1.13.6",
-    "@orpc/zod": "^1.13.6",
+    "@orpc/openapi": "^2.0.0",
+    "@orpc/server": "^2.0.0",
+    "@orpc/zod": "^2.0.0",
     "@rexa-developer/tiks": "^0.3.0",
     "@tweakpane/core": "^2.0.5",
     "canvas-confetti": "^1.9.4",
